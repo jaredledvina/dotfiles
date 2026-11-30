@@ -2,8 +2,9 @@
 My personal dotfiles repo 
 
 ## Prerequisites
-0. Generate a new SSH key: `ssh-keygen -t ed25519 -C "foo bar"
-1. Add the public key to Github: https://github.com/settings/ssh/new
+0. Install [Homebrew](https://brew.sh) and the 1Password app
+1. In 1Password, enable Settings > Developer > "Use the SSH agent"; the
+   GitHub SSH key (`.ssh/1password.pub`) lives in 1Password
 
 ## Setup
 0. `cd $HOME`

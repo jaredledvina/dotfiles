@@ -1,5 +1,7 @@
-# Base16 Shell - https://github.com/base16-project/base16-shell
-BASE16_SHELL_PATH="$HOME/.config/base16-shell"
+# Tinted Shell - https://github.com/tinted-theming/tinted-shell
+# Theme state lives in ~/.config/tinted-theming/; switch with base16_<name>.
+BASE16_SHELL_PATH="$HOME/.config/tinted-theming/tinted-shell"
+BASE16_THEME_DEFAULT="tomorrow-night"
 [ -n "$PS1" ] && \
   [ -s "$BASE16_SHELL_PATH/profile_helper.sh" ] && \
     source "$BASE16_SHELL_PATH/profile_helper.sh"

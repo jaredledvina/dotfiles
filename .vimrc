@@ -57,10 +57,10 @@ set formatoptions+=j
 " Enable backup files and store them in ~/.vim/backup
 set backup
 set writebackup
-set backupdir=~/.vim/backup
+set backupdir=~/.vim/backup//
 
 " Enable swap files and store them in ~/.vim/swap
-set directory=~/.vim/swap
+set directory=~/.vim/swap//
 
 " Show 80 character column if we can
 if exists('+colorcolumn')

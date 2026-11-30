@@ -21,6 +21,17 @@ My personal dotfiles repo
 1. `dot super_update_install`
 2. Open a new session and enjoy
 
+### Local macOS 1Password SSH agent setup:
+
+Do this before `install`, which replaces `~/.ssh/config`. `IdentitiesOnly` is
+on, so `~/.ssh/1password.pub` (tracked) tells ssh which agent key to offer.
+
+```
+❯ cat ~/.ssh/config.d/1password
+Host *
+  IdentityAgent "~/Library/Group Containers/2BUA8C4S2C.com.1password/t/agent.sock"
+```
+
 ### Local macOS 1Password Gitconfig setup:
 
 ```

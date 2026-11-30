@@ -5,6 +5,7 @@ export EDITOR="$VISUAL"
 
 # Prepend our dirs to the inherited PATH; -U drops later duplicates
 typeset -U path
+export PATH  # zsh does not export a PATH it made up itself
 path=(
   $HOME/.bin
   /opt/homebrew/{bin,sbin}

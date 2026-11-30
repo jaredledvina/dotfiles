@@ -28,6 +28,12 @@
     wip = for-each-ref --sort='authordate:iso8601' --format=' %(color:green)%(authordate:relative)%09%(color:white)%(refname:short)' refs/heads
 [pull]
     rebase = true
+[push]
+    autoSetupRemote = true
+[rerere]
+    enabled = true
+[diff]
+    algorithm = histogram
 [tag]
     forceSignAnnotated = true
 [gpg "ssh"]

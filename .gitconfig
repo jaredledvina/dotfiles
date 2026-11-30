@@ -30,6 +30,8 @@
     rebase = true
 [tag]
     forceSignAnnotated = true
+[gpg "ssh"]
+    allowedSignersFile = ~/.ssh/allowed_signers
 [include]
     path = ~/.gitconfig.d/local
 [init]

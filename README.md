@@ -10,11 +10,13 @@ My personal dotfiles repo
 1. `git clone https://github.com/akerl/....git`
 2. `mkdir Projects && cd Projects`
 3. `git clone git@github.com:jaredledvina/dotfiles.git`
-4. `~/.../bin/... conf ~/Projects/dotfiles/.dotdotdot.conf`
-5. `~/.../bin/... update`
-6. `~/.../bin/... install`
-7. `exit`
-8. Open a new session and enjoy
+4. `brew bundle --file ~/Projects/dotfiles/Brewfile`
+5. On macOS with 1Password, create `~/.ssh/config.d/1password` (see below)
+6. `~/.../bin/... conf ~/Projects/dotfiles/.dotdotdot.conf`
+7. `~/.../bin/... update`
+8. `~/.../bin/... install`
+9. `exit`
+10. Open a new session and enjoy
 
 ## Updating
 0. Edit, add, and push change

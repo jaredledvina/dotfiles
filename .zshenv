@@ -1,5 +1,7 @@
 export LANG='en_US.UTF-8'
 export LC_ALL='en_US.UTF-8'
+export VISUAL='vim'
+export EDITOR="$VISUAL"
 
 # Prepend our dirs to the inherited PATH; -U drops later duplicates
 typeset -U path

@@ -1,6 +1,5 @@
 export LANG='en_US.UTF-8'
 export LC_ALL='en_US.UTF-8'
-export GOPATH=$HOME/Projects
 
 # Prepend our dirs to the inherited PATH; -U drops later duplicates
 typeset -U path
@@ -10,7 +9,7 @@ path=(
   /usr/local/{bin,sbin}
   $path
   /usr/{bin,sbin} /{bin,sbin}
-  $GOPATH/bin
+  ${GOPATH:-$HOME/go}/bin  # go install target (Go default GOPATH)
 )
 
 # Homebrew completions; must be on fpath before prezto runs compinit

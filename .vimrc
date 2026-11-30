@@ -29,23 +29,15 @@ let g:ansible_unindent_after_newline = 1
 
 " Offset scroll by 10 lines
 set scrolloff=10
-" Force a fast tty connection
-set ttyfast
 " Show line number and relative numbers
 set number
 set relativenumber
-
-" Configure whitespace characters
-set listchars=eol:¬,tab:>·,trail:~,extends:>,precedes:<,space:␣
 
 " Apparently I'm supposed to be using ctags
 set tags=tags
 
 " Yank into the system clipboard
 set clipboard=unnamed
-
-" No need to be compatible with vi
-set nocompatible
 
 " Delete comment character when joining commented lines
 set formatoptions+=j
@@ -58,10 +50,8 @@ set backupdir=~/.vim/backup//
 " Enable swap files and store them in ~/.vim/swap
 set directory=~/.vim/swap//
 
-" Show 80 character column if we can
-if exists('+colorcolumn')
-    set colorcolumn=81
-endif
+" Show 80 character column
+set colorcolumn=81
 
 " Use F1 to toggle line numbers
 nmap <F1> :set number! relativenumber! relativenumber?<cr>
@@ -72,10 +62,6 @@ nnoremap <silent> <C-z> :FZF<CR>
 
 " Change Leader to space for increased sanity
 let mapleader = "\<Space>"
-
-" Toggle paste with F2
-nnoremap <F2> :set invpaste paste?<cr>
-set pastetoggle=<F2>
 
 " NERDTree Config
 " open/close nerdtree window with -
@@ -88,12 +74,3 @@ autocmd VimEnter * if argc() == 0 && !exists("s:std_in") | NERDTree | endif
 " Exit Vim if NERDTree is the only window remaining in the only tab (Vim 9 form
 " from the NERDTree README; a direct :quit inside BufEnter is Vim 8 only)
 autocmd BufEnter * if tabpagenr('$') == 1 && winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | call feedkeys(":quit\<CR>:\<BS>") | endif
-
-" FileType configs
-" Get the 2-space YAML as the default when hit carriage return after the colon
-autocmd FileType yaml setlocal expandtab shiftwidth=2 tabstop=2
-" Get the 2-space Ruby as the default when hit carriage return after the colon
-autocmd FileType ruby setlocal expandtab shiftwidth=2 tabstop=2
-autocmd FileType eruby setlocal expandtab shiftwidth=2 tabstop=2
-" Get the 4-space Python as the default when hit carriage return after the colon
-autocmd FileType python setlocal expandtab shiftwidth=4 tabstop=4

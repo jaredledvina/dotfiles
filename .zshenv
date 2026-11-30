@@ -7,9 +7,9 @@ function _build_path() {
     local SBIN_PATHS='/usr/sbin:/sbin'
     local BIN_PATHS='/usr/bin:/bin'
     local ALL_BIN_PATHS="$SBIN_PATHS:$BIN_PATHS"
-    local BREW_PATHS='/opt/brew/bin:/opt/brew/sbin'
+    local BREW_PATHS='/opt/homebrew/bin:/opt/homebrew/sbin'
     local GO_PATHS="$GOPATH/bin"
-    PATH="$HOME/.bin:$BREW_PATHS:$LOCAL_PATHS:$GPG_PATH:$ALL_BIN_PATHS:$GO_PATHS"
+    PATH="$HOME/.bin:$BREW_PATHS:$LOCAL_PATHS:$ALL_BIN_PATHS:$GO_PATHS"
     export PATH
 }
 

@@ -1,4 +1,1 @@
 alias dot='$HOME/.../bin/...'
-if command -v brew >/dev/null 2>&1; then
-  alias ctags="$(brew --prefix)/bin/ctags"
-fi

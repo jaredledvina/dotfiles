@@ -89,8 +89,9 @@ map ] :NERDTreeFind<CR>
 " Open nerdtree if vim was opened without file
 autocmd StdinReadPre * let s:std_in=1
 autocmd VimEnter * if argc() == 0 && !exists("s:std_in") | NERDTree | endif
-" Close vim if only NerdTree is left
-autocmd bufenter * if (winnr("$") == 1 && exists("b:NERDTree") && b:NERDTree.isTabTree()) | q | endif
+" Exit Vim if NERDTree is the only window remaining in the only tab (Vim 9 form
+" from the NERDTree README; a direct :quit inside BufEnter is Vim 8 only)
+autocmd BufEnter * if tabpagenr('$') == 1 && winnr('$') == 1 && exists('b:NERDTree') && b:NERDTree.isTabTree() | call feedkeys(":quit\<CR>:\<BS>") | endif
 
 " FileType configs
 " Get the 2-space YAML as the default when hit carriage return after the colon

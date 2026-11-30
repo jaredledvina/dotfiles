@@ -13,7 +13,9 @@ Plug 'tpope/vim-rails'
 Plug 'tpope/vim-surround'
 Plug 'scrooloose/nerdtree'
 Plug 'Xuyuanp/nerdtree-git-plugin'
-Plug '/usr/local/opt/fzf'
+if isdirectory('/opt/homebrew/opt/fzf')
+  Plug '/opt/homebrew/opt/fzf'
+endif
 Plug 'junegunn/fzf.vim'
 Plug 'farmergreg/vim-lastplace'
 call plug#end()

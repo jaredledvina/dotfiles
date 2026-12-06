@@ -1,0 +1,5 @@
+# Load a project's .envrc on cd (e.g. `dotenv` for a git-ignored .env).
+# Approve a project once with `direnv allow`; it asks again if .envrc changes.
+if command -v direnv >/dev/null; then
+  eval "$(direnv hook zsh)"
+fi
